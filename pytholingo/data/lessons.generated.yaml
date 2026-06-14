@@ -1,0 +1,1205 @@
+course:
+  id: pytholingo-150
+  title: Pytholingo — 150 уровней
+  language: python
+lessons:
+  - id: level-1
+    order: 1
+    title: "Первый шаг"
+    topic: print
+    description: "Выведи на экран приветствие «Привет, мир!»."
+    xp_reward: 10
+    route: /game/1
+    unlock_after: null
+  - id: level-2
+    order: 2
+    title: "Stepik 1: Ввод input · 2"
+    topic: input_io
+    description: "Узел 2: Пелагея просит починить узел «периметр». переменная answer уже хранит вв"
+    xp_reward: 10
+    route: /game/2
+    unlock_after: level-1
+  - id: level-3
+    order: 3
+    title: "Stepik 1: Переменные · 3"
+    topic: variables
+    description: "Узел 3: Хакеры испортили узел «лог трафика». сохрани число 4 в переменную count "
+    xp_reward: 10
+    route: /game/3
+    unlock_after: level-2
+  - id: level-4
+    order: 4
+    title: "Stepik 1: Строки · 4"
+    topic: strings
+    description: "Узел 4: Стажёр, спаси узел «дешифратор». запиши текст «Сигнал» в переменную msg "
+    xp_reward: 10
+    route: /game/4
+    unlock_after: level-3
+  - id: level-5
+    order: 5
+    title: "Переменная age"
+    topic: numbers
+    description: "Сохрани число 10 в переменную с именем age и покажи его на экране."
+    xp_reward: 10
+    route: /game/5
+    unlock_after: level-4
+  - id: level-6
+    order: 6
+    title: "Stepik 1: Команда print · 6"
+    topic: print
+    description: "Узел 6: Пелагея просит починить узел «барьер». выведи на экран слово «Лаборатори"
+    xp_reward: 10
+    route: /game/6
+    unlock_after: level-5
+  - id: level-7
+    order: 7
+    title: "Stepik 2: Условие if · 7"
+    topic: if
+    description: "Узел 7: Хакеры испортили узел «агент». в переменной age = 21. Если age > 18, выв"
+    xp_reward: 10
+    route: /game/7
+    unlock_after: level-6
+  - id: level-8
+    order: 8
+    title: "Stepik 2: Условие else · 8"
+    topic: if_else
+    description: "Узел 8: Стажёр, спаси узел «туннель». age = 18. Если age >= 18 — выведи «Взрослы"
+    xp_reward: 10
+    route: /game/8
+    unlock_after: level-7
+  - id: level-9
+    order: 9
+    title: "Stepik 2: Цепочка elif · 9"
+    topic: elif
+    description: "Узел 9: Данил Евгеньевич поручает восстановить узел «сервер». оценка 49. Если >="
+    xp_reward: 10
+    route: /game/9
+    unlock_after: level-8
+  - id: level-10
+    order: 10
+    title: "Мини-проверка: основы"
+    topic: checkpoint
+    description: ""
+    xp_reward: 10
+    route: /game/10
+    unlock_after: level-9
+  - id: level-11
+    order: 11
+    title: "Stepik 2: Комментарии · 11"
+    topic: comments
+    description: "Узел 11: Хакеры испортили узел «архив». напиши комментарий # узел 11, затем выве"
+    xp_reward: 10
+    route: /game/11
+    unlock_after: level-10
+  - id: level-12
+    order: 12
+    title: "Stepik 2: Условие if · 12"
+    topic: if
+    description: "Узел 12: Стажёр, спаси узел «шлюз». в переменной age = 16. Если age > 18, выведи"
+    xp_reward: 10
+    route: /game/12
+    unlock_after: level-11
+  - id: level-13
+    order: 13
+    title: "Stepik 3: Условие else · 13"
+    topic: if_else
+    description: "Узел 13: Данил Евгеньевич поручает восстановить узел «мониторинг». age = 23. Есл"
+    xp_reward: 10
+    route: /game/13
+    unlock_after: level-12
+  - id: level-14
+    order: 14
+    title: "Stepik 3: Числа · 14"
+    topic: numbers
+    description: "Узел 14: Пелагея просит починить узел «периметр». в редакторе уже есть a = 3 и b"
+    xp_reward: 10
+    route: /game/14
+    unlock_after: level-13
+  - id: level-15
+    order: 15
+    title: "Stepik 3: Строки · 15"
+    topic: strings
+    description: "Узел 15: Хакеры испортили узел «лог трафика». запиши текст «Монитор» в переменну"
+    xp_reward: 10
+    route: /game/15
+    unlock_after: level-14
+  - id: level-16
+    order: 16
+    title: "Stepik 3: Математика Python · 16"
+    topic: math_ops
+    description: "Узел 16: Стажёр, спаси узел «дешифратор». вычисли 2 ** 2 (возведение в степень) "
+    xp_reward: 10
+    route: /game/16
+    unlock_after: level-15
+  - id: level-17
+    order: 17
+    title: "Stepik 3: Склейка строк · 17"
+    topic: string_concat
+    description: "Узел 17: Данил Евгеньевич поручает восстановить узел «узел связи». склей «Сигнал"
+    xp_reward: 10
+    route: /game/17
+    unlock_after: level-16
+  - id: level-18
+    order: 18
+    title: "Stepik 4: Числа · 18"
+    topic: numbers
+    description: "Узел 18: Пелагея просит починить узел «барьер». в редакторе уже есть a = 1 и b ="
+    xp_reward: 10
+    route: /game/18
+    unlock_after: level-17
+  - id: level-19
+    order: 19
+    title: "Stepik 4: Цикл for · 19"
+    topic: for
+    description: "Узел 19: Хакеры испортили узел «агент». циклом for выведи числа от 0 до 4 — кажд"
+    xp_reward: 10
+    route: /game/19
+    unlock_after: level-18
+  - id: level-20
+    order: 20
+    title: "Кризис · уровень 20"
+    topic: checkpoint
+    description: ""
+    xp_reward: 10
+    route: /game/20
+    unlock_after: level-19
+  - id: level-21
+    order: 21
+    title: "Stepik 4: Функция range · 21"
+    topic: range
+    description: "Узел 21: Данил Евгеньевич поручает восстановить узел «сервер». выведи числа от 0"
+    xp_reward: 10
+    route: /game/21
+    unlock_after: level-20
+  - id: level-22
+    order: 22
+    title: "Stepik 4: Цикл while · 22"
+    topic: while
+    description: "Узел 22: Пелагея просит починить узел «резерв». выведи числа 0 и 1 с помощью whi"
+    xp_reward: 10
+    route: /game/22
+    unlock_after: level-21
+  - id: level-23
+    order: 23
+    title: "Stepik 4: break и continue · 23"
+    topic: break_continue
+    description: "Узел 23: Хакеры испортили узел «архив». цикл for по range(6): выведи только числ"
+    xp_reward: 10
+    route: /game/23
+    unlock_after: level-22
+  - id: level-24
+    order: 24
+    title: "Stepik 5: Цикл for · 24"
+    topic: for
+    description: "Узел 24: Стажёр, спаси узел «шлюз». цикл по списку атак на узле «шлюз» — выведи "
+    xp_reward: 10
+    route: /game/24
+    unlock_after: level-23
+  - id: level-25
+    order: 25
+    title: "Stepik 5: Функция range · 25"
+    topic: range
+    description: "Узел 25: Данил Евгеньевич поручает восстановить узел «мониторинг». выведи числа "
+    xp_reward: 10
+    route: /game/25
+    unlock_after: level-24
+  - id: level-26
+    order: 26
+    title: "Stepik 5: Строки · 26"
+    topic: strings
+    description: "Узел 26: Пелагея просит починить узел «периметр». склей строки «Привет, » и «Кур"
+    xp_reward: 10
+    route: /game/26
+    unlock_after: level-25
+  - id: level-27
+    order: 27
+    title: "Stepik 5: Склейка строк · 27"
+    topic: string_concat
+    description: "Узел 27: Хакеры испортили узел «лог трафика». склей «Сигнал» и «Псков» через + и"
+    xp_reward: 10
+    route: /game/27
+    unlock_after: level-26
+  - id: level-28
+    order: 28
+    title: "Stepik 5: Функция len · 28"
+    topic: len
+    description: "Узел 28: Стажёр, спаси узел «дешифратор». выведи длину строки «Монитор» через le"
+    xp_reward: 10
+    route: /game/28
+    unlock_after: level-27
+  - id: level-29
+    order: 29
+    title: "Stepik 6: Строки · 29"
+    topic: strings
+    description: "Узел 29: Данил Евгеньевич поручает восстановить узел «узел связи». склей строки "
+    xp_reward: 10
+    route: /game/29
+    unlock_after: level-28
+  - id: level-30
+    order: 30
+    title: "Кризис · уровень 30"
+    topic: checkpoint
+    description: ""
+    xp_reward: 10
+    route: /game/30
+    unlock_after: level-29
+  - id: level-31
+    order: 31
+    title: "Stepik 6: Склейка строк · 31"
+    topic: string_concat
+    description: "Узел 31: Хакеры испортили узел «агент». склей «Лаборатория» и «Казань» через + и"
+    xp_reward: 10
+    route: /game/31
+    unlock_after: level-30
+  - id: level-32
+    order: 32
+    title: "Stepik 6: Списки · 32"
+    topic: lists
+    description: "Узел 32: Стажёр, спаси узел «туннель». цикл по списку атак на узле «туннель» — в"
+    xp_reward: 10
+    route: /game/32
+    unlock_after: level-31
+  - id: level-33
+    order: 33
+    title: "Stepik 6: Методы списков · 33"
+    topic: list_methods
+    description: "Узел 33: Данил Евгеньевич поручает восстановить узел «сервер». цикл по списку ат"
+    xp_reward: 10
+    route: /game/33
+    unlock_after: level-32
+  - id: level-34
+    order: 34
+    title: "Stepik 6: Цикл for · 34"
+    topic: for
+    description: "Узел 34: Пелагея просит починить узел «резерв». цикл по списку атак на узле «рез"
+    xp_reward: 10
+    route: /game/34
+    unlock_after: level-33
+  - id: level-35
+    order: 35
+    title: "Stepik 7: Функция len · 35"
+    topic: len
+    description: "Узел 35: Хакеры испортили узел «архив». выведи длину строки «Код» через len()."
+    xp_reward: 10
+    route: /game/35
+    unlock_after: level-34
+  - id: level-36
+    order: 36
+    title: "Stepik 7: Списки · 36"
+    topic: lists
+    description: "Узел 36: Стажёр, спаси узел «шлюз». цикл по списку атак на узле «шлюз» — выведи "
+    xp_reward: 10
+    route: /game/36
+    unlock_after: level-35
+  - id: level-37
+    order: 37
+    title: "Stepik 7: Методы списков · 37"
+    topic: list_methods
+    description: "Узел 37: Данил Евгеньевич поручает восстановить узел «мониторинг». цикл по списк"
+    xp_reward: 10
+    route: /game/37
+    unlock_after: level-36
+  - id: level-38
+    order: 38
+    title: "Stepik 7: Цикл for · 38"
+    topic: for
+    description: "Узел 38: Пелагея просит починить узел «периметр». цикл по списку атак на узле «п"
+    xp_reward: 10
+    route: /game/38
+    unlock_after: level-37
+  - id: level-39
+    order: 39
+    title: "Stepik 7: Цикл while · 39"
+    topic: while
+    description: "Узел 39: Хакеры испортили узел «лог трафика». выведи числа от 0 до 1 через while"
+    xp_reward: 10
+    route: /game/39
+    unlock_after: level-38
+  - id: level-40
+    order: 40
+    title: "Кризис · уровень 40"
+    topic: checkpoint
+    description: ""
+    xp_reward: 10
+    route: /game/40
+    unlock_after: level-39
+  - id: level-41
+    order: 41
+    title: "Stepik 8: Списки · 41"
+    topic: lists
+    description: "Узел 41: Данил Евгеньевич поручает восстановить узел «узел связи». цикл по списк"
+    xp_reward: 10
+    route: /game/41
+    unlock_after: level-40
+  - id: level-42
+    order: 42
+    title: "Stepik 8: Условие else · 42"
+    topic: if_else
+    description: "Узел 42: Пелагея просит починить узел «барьер». age = 22. Если age >= 18 — вывед"
+    xp_reward: 10
+    route: /game/42
+    unlock_after: level-41
+  - id: level-43
+    order: 43
+    title: "Stepik 8: Цикл for · 43"
+    topic: for
+    description: "Узел 43: Хакеры испортили узел «агент». цикл по списку атак на узле «агент» — вы"
+    xp_reward: 10
+    route: /game/43
+    unlock_after: level-42
+  - id: level-44
+    order: 44
+    title: "Stepik 8: Мини-проект Stepik · 44"
+    topic: mini_project
+    description: "Узел 44: Стажёр, спаси узел «туннель». мини-проект «Угадайка пин-кода» для узла "
+    xp_reward: 10
+    route: /game/44
+    unlock_after: level-43
+  - id: level-45
+    order: 45
+    title: "Stepik 8: Цикл for · 45"
+    topic: for
+    description: "Узел 45: Данил Евгеньевич поручает восстановить узел «сервер». цикл по списку ат"
+    xp_reward: 10
+    route: /game/45
+    unlock_after: level-44
+  - id: level-46
+    order: 46
+    title: "Stepik 8: Списки · 46"
+    topic: lists
+    description: "Узел 46: Пелагея просит починить узел «резерв». цикл по списку атак на узле «рез"
+    xp_reward: 10
+    route: /game/46
+    unlock_after: level-45
+  - id: level-47
+    order: 47
+    title: "Stepik 8: Склейка строк · 47"
+    topic: string_concat
+    description: "Узел 47: Хакеры испортили узел «архив». используй f-строку: выведи «Узел 47: Сиг"
+    xp_reward: 10
+    route: /game/47
+    unlock_after: level-46
+  - id: level-48
+    order: 48
+    title: "Stepik 8: Мини-проект Stepik · 48"
+    topic: mini_project
+    description: "Узел 48: Стажёр, спаси узел «шлюз». мини-проект «Угадайка пин-кода» для узла «шл"
+    xp_reward: 10
+    route: /game/48
+    unlock_after: level-47
+  - id: level-49
+    order: 49
+    title: "Stepik 8: Цикл for · 49"
+    topic: for
+    description: "Узел 49: Данил Евгеньевич поручает восстановить узел «мониторинг». цикл по списк"
+    xp_reward: 10
+    route: /game/49
+    unlock_after: level-48
+  - id: level-50
+    order: 50
+    title: "Финал начального ранга"
+    topic: checkpoint
+    description: ""
+    xp_reward: 10
+    route: /game/50
+    unlock_after: level-49
+  - id: level-51
+    order: 51
+    title: "Функция greet"
+    topic: functions
+    description: "Напиши функцию приветствия: она принимает имя и выводит «Привет,» и это имя. Выз"
+    xp_reward: 15
+    route: /game/51
+    unlock_after: level-50
+  - id: level-52
+    order: 52
+    title: "Stepik 9: Словари · 2"
+    topic: dict
+    description: "Узел 52: Улика ведёт к узел «дешифратор». напиши restore_node(name) и check_node"
+    xp_reward: 15
+    route: /game/52
+    unlock_after: level-51
+  - id: level-53
+    order: 53
+    title: "Stepik 9: try/except · 3"
+    topic: try
+    description: "Узел 53: Профессор шепчет из кабинета: восстанови узел «узел связи». блок except"
+    xp_reward: 15
+    route: /game/53
+    unlock_after: level-52
+  - id: level-54
+    order: 54
+    title: "Stepik 9: Логика and/or · 4"
+    topic: boolean
+    description: "Узел 54: Пелагея ведёт оборону — чини узел «барьер». x = 4. Выведи True, если x "
+    xp_reward: 15
+    route: /game/54
+    unlock_after: level-53
+  - id: level-55
+    order: 55
+    title: "Stepik 9: Функция enumerate · 5"
+    topic: enumerate
+    description: "Узел 55: Вуаль атакует узел «агент». перебери [\"узел\",\"сигнал\",\"лог\"] чере"
+    xp_reward: 15
+    route: /game/55
+    unlock_after: level-54
+  - id: level-56
+    order: 56
+    title: "Stepik 9: Функции def · 6"
+    topic: functions
+    description: "Узел 56: Улика ведёт к узел «туннель». напиши restore_node(name) и check_node(na"
+    xp_reward: 15
+    route: /game/56
+    unlock_after: level-55
+  - id: level-57
+    order: 57
+    title: "Stepik 9: Словари · 7"
+    topic: dict
+    description: "Узел 57: Профессор шепчет из кабинета: восстанови узел «сервер». напиши restore_"
+    xp_reward: 15
+    route: /game/57
+    unlock_after: level-56
+  - id: level-58
+    order: 58
+    title: "Stepik 9: try/except · 8"
+    topic: try
+    description: "Узел 58: Пелагея ведёт оборону — чини узел «резерв». допиши except: при ошибке д"
+    xp_reward: 15
+    route: /game/58
+    unlock_after: level-57
+  - id: level-59
+    order: 59
+    title: "Stepik 10: Словари · 9"
+    topic: dict
+    description: "Узел 59: Вуаль атакует узел «архив». напиши restore_node(name) и check_node(name"
+    xp_reward: 15
+    route: /game/59
+    unlock_after: level-58
+  - id: level-60
+    order: 60
+    title: "Кризис · уровень 60"
+    topic: checkpoint
+    description: ""
+    xp_reward: 15
+    route: /game/60
+    unlock_after: level-59
+  - id: level-61
+    order: 61
+    title: "Stepik 10: Строки и split · 11"
+    topic: strings_split
+    description: "Узел 61: Профессор шепчет из кабинета: восстанови узел «мониторинг». список ['a'"
+    xp_reward: 15
+    route: /game/61
+    unlock_after: level-60
+  - id: level-62
+    order: 62
+    title: "Stepik 10: Срезы · 12"
+    topic: slices
+    description: "Узел 62: Пелагея ведёт оборону — чини узел «периметр». строка 'Мониторинг'. Выве"
+    xp_reward: 15
+    route: /game/62
+    unlock_after: level-61
+  - id: level-63
+    order: 63
+    title: "Stepik 10: List comprehension · 13"
+    topic: comprehension
+    description: "Узел 63: Вуаль атакует узел «лог трафика». list comprehension умножает на 3 вмес"
+    xp_reward: 15
+    route: /game/63
+    unlock_after: level-62
+  - id: level-64
+    order: 64
+    title: "Stepik 10: Словари · 14"
+    topic: dict
+    description: "Узел 64: Улика ведёт к узел «дешифратор». напиши restore_node(name) и check_node"
+    xp_reward: 15
+    route: /game/64
+    unlock_after: level-63
+  - id: level-65
+    order: 65
+    title: "Stepik 10: Строки и split · 15"
+    topic: strings_split
+    description: "Узел 65: Профессор шепчет из кабинета: восстанови узел «узел связи». строка '  П"
+    xp_reward: 15
+    route: /game/65
+    unlock_after: level-64
+  - id: level-66
+    order: 66
+    title: "Stepik 10: Срезы · 16"
+    topic: slices
+    description: "Узел 66: Пелагея ведёт оборону — чини узел «барьер». дан text = 'Python'. Допиши"
+    xp_reward: 15
+    route: /game/66
+    unlock_after: level-65
+  - id: level-67
+    order: 67
+    title: "Stepik 11: List comprehension · 17"
+    topic: comprehension
+    description: "Узел 67: Вуаль атакует узел «агент». список [len(w) for w in ['Стажёр', 'ab', 'x"
+    xp_reward: 15
+    route: /game/67
+    unlock_after: level-66
+  - id: level-68
+    order: 68
+    title: "Stepik 11: List comprehension · 18"
+    topic: comprehension
+    description: "Узел 68: Улика ведёт к узел «туннель». допиши список квадратов чисел 0..3 и выве"
+    xp_reward: 15
+    route: /game/68
+    unlock_after: level-67
+  - id: level-69
+    order: 69
+    title: "Stepik 11: Строки и split · 19"
+    topic: strings_split
+    description: "Узел 69: Профессор шепчет из кабинета: восстанови узел «сервер». разделитель в s"
+    xp_reward: 15
+    route: /game/69
+    unlock_after: level-68
+  - id: level-70
+    order: 70
+    title: "Кризис · уровень 70"
+    topic: checkpoint
+    description: ""
+    xp_reward: 15
+    route: /game/70
+    unlock_after: level-69
+  - id: level-71
+    order: 71
+    title: "Stepik 11: Срезы · 21"
+    topic: slices
+    description: "Узел 71: Вуаль атакует узел «архив». список [0,1,2,3,4,5]. Выведи срез [1:4]."
+    xp_reward: 15
+    route: /game/71
+    unlock_after: level-70
+  - id: level-72
+    order: 72
+    title: "Stepik 11: try/except · 22"
+    topic: try
+    description: "Узел 72: Улика ведёт к узел «шлюз». список [1, 2, 3]. Попробуй взять элемент с и"
+    xp_reward: 15
+    route: /game/72
+    unlock_after: level-71
+  - id: level-73
+    order: 73
+    title: "Stepik 11: List comprehension · 23"
+    topic: comprehension
+    description: "Узел 73: Профессор шепчет из кабинета: восстанови узел «мониторинг». list compre"
+    xp_reward: 15
+    route: /game/73
+    unlock_after: level-72
+  - id: level-74
+    order: 74
+    title: "Stepik 11: Строки и split · 24"
+    topic: strings_split
+    description: "Узел 74: Пелагея ведёт оборону — чини узел «периметр». строка '  Лаборатория  '."
+    xp_reward: 15
+    route: /game/74
+    unlock_after: level-73
+  - id: level-75
+    order: 75
+    title: "Stepik 12: Срезы · 25"
+    topic: slices
+    description: "Узел 75: Вуаль атакует узел «лог трафика». список [0,1,2,3,4,5]. Выведи срез [1:"
+    xp_reward: 15
+    route: /game/75
+    unlock_after: level-74
+  - id: level-76
+    order: 76
+    title: "Stepik 12: try/except · 26"
+    topic: try
+    description: "Узел 76: Улика ведёт к узел «дешифратор». допиши except: при ошибке деления выве"
+    xp_reward: 15
+    route: /game/76
+    unlock_after: level-75
+  - id: level-77
+    order: 77
+    title: "Stepik 12: try/except · 27"
+    topic: try
+    description: "Узел 77: Профессор шепчет из кабинета: восстанови узел «узел связи». список [1, "
+    xp_reward: 15
+    route: /game/77
+    unlock_after: level-76
+  - id: level-78
+    order: 78
+    title: "Stepik 12: Функции def · 28"
+    topic: functions
+    description: "Узел 78: Пелагея ведёт оборону — чини узел «барьер». напиши restore_node(name) и"
+    xp_reward: 15
+    route: /game/78
+    unlock_after: level-77
+  - id: level-79
+    order: 79
+    title: "Stepik 12: Словари · 29"
+    topic: dict
+    description: "Узел 79: Вуаль атакует узел «агент». напиши restore_node(name) и check_node(name"
+    xp_reward: 15
+    route: /game/79
+    unlock_after: level-78
+  - id: level-80
+    order: 80
+    title: "Кризис · уровень 80"
+    topic: checkpoint
+    description: ""
+    xp_reward: 15
+    route: /game/80
+    unlock_after: level-79
+  - id: level-81
+    order: 81
+    title: "Stepik 12: Мини-проект Stepik · 31"
+    topic: mini_project
+    description: "Узел 81: Профессор шепчет из кабинета: восстанови узел «сервер». мини-проект «Уг"
+    xp_reward: 15
+    route: /game/81
+    unlock_after: level-80
+  - id: level-82
+    order: 82
+    title: "Stepik 12: try/except · 32"
+    topic: try
+    description: "Узел 82: Пелагея ведёт оборону — чини узел «резерв». список [1, 2, 3]. Попробуй "
+    xp_reward: 15
+    route: /game/82
+    unlock_after: level-81
+  - id: level-83
+    order: 83
+    title: "Stepik 13: Функции def · 33"
+    topic: functions
+    description: "Узел 83: Вуаль атакует узел «архив». напиши restore_node(name) и check_node(name"
+    xp_reward: 15
+    route: /game/83
+    unlock_after: level-82
+  - id: level-84
+    order: 84
+    title: "Stepik 13: Словари · 34"
+    topic: dict
+    description: "Узел 84: Улика ведёт к узел «шлюз». напиши restore_node(name) и check_node(name,"
+    xp_reward: 15
+    route: /game/84
+    unlock_after: level-83
+  - id: level-85
+    order: 85
+    title: "Stepik 13: Логика and/or · 35"
+    topic: boolean
+    description: "Узел 85: Профессор шепчет из кабинета: восстанови узел «мониторинг». age = 20. В"
+    xp_reward: 15
+    route: /game/85
+    unlock_after: level-84
+  - id: level-86
+    order: 86
+    title: "Stepik 13: Функция enumerate · 36"
+    topic: enumerate
+    description: "Узел 86: Пелагея ведёт оборону — чини узел «периметр». допиши цикл enumerate для"
+    xp_reward: 15
+    route: /game/86
+    unlock_after: level-85
+  - id: level-87
+    order: 87
+    title: "Stepik 13: Функции def · 37"
+    topic: functions
+    description: "Узел 87: Вуаль атакует узел «лог трафика». напиши restore_node(name) и check_nod"
+    xp_reward: 15
+    route: /game/87
+    unlock_after: level-86
+  - id: level-88
+    order: 88
+    title: "Stepik 13: Словари · 38"
+    topic: dict
+    description: "Узел 88: Улика ведёт к узел «дешифратор». напиши restore_node(name) и check_node"
+    xp_reward: 15
+    route: /game/88
+    unlock_after: level-87
+  - id: level-89
+    order: 89
+    title: "Stepik 13: Логика and/or · 39"
+    topic: boolean
+    description: "Узел 89: Профессор шепчет из кабинета: восстанови узел «узел связи». условие исп"
+    xp_reward: 15
+    route: /game/89
+    unlock_after: level-88
+  - id: level-90
+    order: 90
+    title: "Кризис · уровень 90"
+    topic: checkpoint
+    description: ""
+    xp_reward: 15
+    route: /game/90
+    unlock_after: level-89
+  - id: level-91
+    order: 91
+    title: "Stepik 14: Функция enumerate · 41"
+    topic: enumerate
+    description: "Узел 91: Вуаль атакует узел «агент». список ['x', 'y', 'z']. Выведи количество э"
+    xp_reward: 15
+    route: /game/91
+    unlock_after: level-90
+  - id: level-92
+    order: 92
+    title: "Stepik 14: Функции def · 42"
+    topic: functions
+    description: "Узел 92: Улика ведёт к узел «туннель». напиши restore_node(name) и check_node(na"
+    xp_reward: 15
+    route: /game/92
+    unlock_after: level-91
+  - id: level-93
+    order: 93
+    title: "Stepik 14: Строки и split · 43"
+    topic: strings_split
+    description: "Узел 93: Профессор шепчет из кабинета: восстанови узел «сервер». разделитель в s"
+    xp_reward: 15
+    route: /game/93
+    unlock_after: level-92
+  - id: level-94
+    order: 94
+    title: "Stepik 14: Срезы · 44"
+    topic: slices
+    description: "Узел 94: Пелагея ведёт оборону — чини узел «резерв». строка 'Периметр'. Выведи е"
+    xp_reward: 15
+    route: /game/94
+    unlock_after: level-93
+  - id: level-95
+    order: 95
+    title: "Stepik 14: List comprehension · 45"
+    topic: comprehension
+    description: "Узел 95: Вуаль атакует узел «архив». список [str(x) for x in range(5)]. Склей че"
+    xp_reward: 15
+    route: /game/95
+    unlock_after: level-94
+  - id: level-96
+    order: 96
+    title: "Stepik 14: Мини-проект Stepik · 46"
+    topic: mini_project
+    description: "Узел 96: Улика ведёт к узел «шлюз». мини-проект «Угадайка пин-кода» для узла «шл"
+    xp_reward: 15
+    route: /game/96
+    unlock_after: level-95
+  - id: level-97
+    order: 97
+    title: "Stepik 14: Строки и split · 47"
+    topic: strings_split
+    description: "Узел 97: Профессор шепчет из кабинета: восстанови узел «мониторинг». строка 'хак"
+    xp_reward: 15
+    route: /game/97
+    unlock_after: level-96
+  - id: level-98
+    order: 98
+    title: "Stepik 14: Срезы · 48"
+    topic: slices
+    description: "Узел 98: Пелагея ведёт оборону — чини узел «периметр». распарси лог и найди IP х"
+    xp_reward: 15
+    route: /game/98
+    unlock_after: level-97
+  - id: level-99
+    order: 99
+    title: "Stepik 14: List comprehension · 49"
+    topic: comprehension
+    description: "Узел 99: Вуаль атакует узел «лог трафика». распарси лог и найди IP хакера для уз"
+    xp_reward: 15
+    route: /game/99
+    unlock_after: level-98
+  - id: level-100
+    order: 100
+    title: "Финал среднего ранга"
+    topic: checkpoint
+    description: ""
+    xp_reward: 15
+    route: /game/100
+    unlock_after: level-99
+  - id: level-101
+    order: 101
+    title: "Рекурсия: factorial"
+    topic: files
+    description: "Напиши рекурсивную функцию факториала и покажи на экране факториал числа 5."
+    xp_reward: 20
+    route: /game/101
+    unlock_after: level-100
+  - id: level-102
+    order: 102
+    title: "Stepik 15: Кортежи · 2"
+    topic: tuples
+    description: "Узел 102: Страж сбоит, почини узел «барьер». распарси лог и найди IP хакера для "
+    xp_reward: 20
+    route: /game/102
+    unlock_after: level-101
+  - id: level-103
+    order: 103
+    title: "Stepik 15: Данные JSON · 3"
+    topic: json
+    description: "Узел 103: Глитч в узел «агент». распарси лог и найди IP хакера для узла «агент»."
+    xp_reward: 20
+    route: /game/103
+    unlock_after: level-102
+  - id: level-104
+    order: 104
+    title: "Stepik 15: Рекурсия · 4"
+    topic: recursion
+    description: "Узел 104: Финальный рывок: спаси узел «туннель». распарси лог и найди IP хакера "
+    xp_reward: 20
+    route: /game/104
+    unlock_after: level-103
+  - id: level-105
+    order: 105
+    title: "Stepik 15: Lambda · 5"
+    topic: lambda
+    description: "Узел 105: Пелагея одна держит фронт — восстанови узел «сервер». распарси лог и н"
+    xp_reward: 20
+    route: /game/105
+    unlock_after: level-104
+  - id: level-106
+    order: 106
+    title: "Stepik 15: Работа с текстом · 6"
+    topic: files
+    description: "Узел 106: Страж сбоит, почини узел «резерв». распарси лог и найди IP хакера для "
+    xp_reward: 20
+    route: /game/106
+    unlock_after: level-105
+  - id: level-107
+    order: 107
+    title: "Stepik 15: Кортежи · 7"
+    topic: tuples
+    description: "Узел 107: Глитч в узел «архив». распарси лог и найди IP хакера для узла «архив»."
+    xp_reward: 20
+    route: /game/107
+    unlock_after: level-106
+  - id: level-108
+    order: 108
+    title: "Stepik 15: Данные JSON · 8"
+    topic: json
+    description: "Узел 108: Финальный рывок: спаси узел «шлюз». распарси лог и найди IP хакера для"
+    xp_reward: 20
+    route: /game/108
+    unlock_after: level-107
+  - id: level-109
+    order: 109
+    title: "Stepik 16: Рекурсия · 9"
+    topic: recursion
+    description: "Узел 109: Пелагея одна держит фронт — восстанови узел «мониторинг». распарси лог"
+    xp_reward: 20
+    route: /game/109
+    unlock_after: level-108
+  - id: level-110
+    order: 110
+    title: "Кризис · уровень 110"
+    topic: checkpoint
+    description: ""
+    xp_reward: 20
+    route: /game/110
+    unlock_after: level-109
+  - id: level-111
+    order: 111
+    title: "Stepik 16: Lambda · 11"
+    topic: lambda
+    description: "Узел 111: Глитч в узел «лог трафика». распарси лог и найди IP хакера для узла «л"
+    xp_reward: 20
+    route: /game/111
+    unlock_after: level-110
+  - id: level-112
+    order: 112
+    title: "Stepik 16: map и filter · 12"
+    topic: map_filter
+    description: "Узел 112: Финальный рывок: спаси узел «дешифратор». распарси лог и найди IP хаке"
+    xp_reward: 20
+    route: /game/112
+    unlock_after: level-111
+  - id: level-113
+    order: 113
+    title: "Stepik 16: Классы · 13"
+    topic: classes
+    description: "Узел 113: Пелагея одна держит фронт — восстанови узел «узел связи». распарси лог"
+    xp_reward: 20
+    route: /game/113
+    unlock_after: level-112
+  - id: level-114
+    order: 114
+    title: "Stepik 16: Рекурсия · 14"
+    topic: recursion
+    description: "Узел 114: Страж сбоит, почини узел «барьер». распарси лог и найди IP хакера для "
+    xp_reward: 20
+    route: /game/114
+    unlock_after: level-113
+  - id: level-115
+    order: 115
+    title: "Stepik 16: Lambda · 15"
+    topic: lambda
+    description: "Узел 115: Глитч в узел «агент». распарси лог и найди IP хакера для узла «агент»."
+    xp_reward: 20
+    route: /game/115
+    unlock_after: level-114
+  - id: level-116
+    order: 116
+    title: "Stepik 16: map и filter · 16"
+    topic: map_filter
+    description: "Узел 116: Финальный рывок: спаси узел «туннель». распарси лог и найди IP хакера "
+    xp_reward: 20
+    route: /game/116
+    unlock_after: level-115
+  - id: level-117
+    order: 117
+    title: "Stepik 17: Классы · 17"
+    topic: classes
+    description: "Узел 117: Пелагея одна держит фронт — восстанови узел «сервер». распарси лог и н"
+    xp_reward: 20
+    route: /game/117
+    unlock_after: level-116
+  - id: level-118
+    order: 118
+    title: "Stepik 17: Классы · 18"
+    topic: classes
+    description: "Узел 118: Страж сбоит, почини узел «резерв». мини-проект: распарси лог лаборатор"
+    xp_reward: 20
+    route: /game/118
+    unlock_after: level-117
+  - id: level-119
+    order: 119
+    title: "Stepik 17: Данные JSON · 19"
+    topic: json
+    description: "Узел 119: Глитч в узел «архив». мини-проект: распарси лог лаборатории и найди IP"
+    xp_reward: 20
+    route: /game/119
+    unlock_after: level-118
+  - id: level-120
+    order: 120
+    title: "Кризис · уровень 120"
+    topic: checkpoint
+    description: ""
+    xp_reward: 20
+    route: /game/120
+    unlock_after: level-119
+  - id: level-121
+    order: 121
+    title: "Stepik 17: Работа с текстом · 21"
+    topic: files
+    description: "Узел 121: Пелагея одна держит фронт — восстанови узел «мониторинг». мини-проект:"
+    xp_reward: 20
+    route: /game/121
+    unlock_after: level-120
+  - id: level-122
+    order: 122
+    title: "Stepik 17: Кортежи · 22"
+    topic: tuples
+    description: "Узел 122: Страж сбоит, почини узел «периметр». мини-проект: распарси лог лаборат"
+    xp_reward: 20
+    route: /game/122
+    unlock_after: level-121
+  - id: level-123
+    order: 123
+    title: "Stepik 17: Классы · 23"
+    topic: classes
+    description: "Узел 123: Глитч в узел «лог трафика». мини-проект: распарси лог лаборатории и на"
+    xp_reward: 20
+    route: /game/123
+    unlock_after: level-122
+  - id: level-124
+    order: 124
+    title: "Stepik 17: Данные JSON · 24"
+    topic: json
+    description: "Узел 124: Финальный рывок: спаси узел «дешифратор». мини-проект: распарси лог ла"
+    xp_reward: 20
+    route: /game/124
+    unlock_after: level-123
+  - id: level-125
+    order: 125
+    title: "Кризис: класс Student"
+    topic: files
+    description: "Узел 125: Пелагея одна держит фронт — восстанови узел «узел связи». мини-проект:"
+    xp_reward: 20
+    route: /game/125
+    unlock_after: level-124
+  - id: level-126
+    order: 126
+    title: "Stepik 18: Кортежи · 26"
+    topic: tuples
+    description: "Узел 126: Страж сбоит, почини узел «барьер». мини-проект: распарси лог лаборатор"
+    xp_reward: 20
+    route: /game/126
+    unlock_after: level-125
+  - id: level-127
+    order: 127
+    title: "Stepik 18: map и filter · 27"
+    topic: map_filter
+    description: "Узел 127: Глитч в узел «агент». мини-проект: распарси лог лаборатории и найди IP"
+    xp_reward: 20
+    route: /game/127
+    unlock_after: level-126
+  - id: level-128
+    order: 128
+    title: "Stepik 18: Рекурсия · 28"
+    topic: recursion
+    description: "Узел 128: Финальный рывок: спаси узел «туннель». мини-проект: распарси лог лабор"
+    xp_reward: 20
+    route: /game/128
+    unlock_after: level-127
+  - id: level-129
+    order: 129
+    title: "Stepik 18: Lambda · 29"
+    topic: lambda
+    description: "Узел 129: Пелагея одна держит фронт — восстанови узел «сервер». мини-проект: рас"
+    xp_reward: 20
+    route: /game/129
+    unlock_after: level-128
+  - id: level-130
+    order: 130
+    title: "Кризис · уровень 130"
+    topic: checkpoint
+    description: ""
+    xp_reward: 20
+    route: /game/130
+    unlock_after: level-129
+  - id: level-131
+    order: 131
+    title: "Stepik 18: Мини-проект Stepik · 31"
+    topic: mini_project
+    description: "Узел 131: Глитч в узел «архив». мини-проект: распарси лог лаборатории и найди IP"
+    xp_reward: 20
+    route: /game/131
+    unlock_after: level-130
+  - id: level-132
+    order: 132
+    title: "Stepik 18: map и filter · 32"
+    topic: map_filter
+    description: "Узел 132: Финальный рывок: спаси узел «шлюз». мини-проект: распарси лог лаборато"
+    xp_reward: 20
+    route: /game/132
+    unlock_after: level-131
+  - id: level-133
+    order: 133
+    title: "Stepik 19: Рекурсия · 33"
+    topic: recursion
+    description: "Узел 133: Пелагея одна держит фронт — восстанови узел «мониторинг». мини-проект:"
+    xp_reward: 20
+    route: /game/133
+    unlock_after: level-132
+  - id: level-134
+    order: 134
+    title: "Stepik 19: Lambda · 34"
+    topic: lambda
+    description: "Узел 134: Страж сбоит, почини узел «периметр». мини-проект: распарси лог лаборат"
+    xp_reward: 20
+    route: /game/134
+    unlock_after: level-133
+  - id: level-135
+    order: 135
+    title: "Босс-уровень 135"
+    topic: boss_combo
+    description: "Мини-проект: распарси лог лаборатории и найди IP хакера для узла «лог трафика»."
+    xp_reward: 20
+    route: /game/135
+    unlock_after: level-134
+  - id: level-136
+    order: 136
+    title: "Stepik 19: Данные JSON · 36"
+    topic: json
+    description: "Узел 136: Финальный рывок: спаси узел «дешифратор». мини-проект: распарси лог ла"
+    xp_reward: 20
+    route: /game/136
+    unlock_after: level-135
+  - id: level-137
+    order: 137
+    title: "Stepik 19: Классы · 37"
+    topic: classes
+    description: "Узел 137: Пелагея одна держит фронт — восстанови узел «узел связи». мини-проект:"
+    xp_reward: 20
+    route: /game/137
+    unlock_after: level-136
+  - id: level-138
+    order: 138
+    title: "Stepik 19: Кортежи · 38"
+    topic: tuples
+    description: "Узел 138: Страж сбоит, почини узел «барьер». мини-проект: распарси лог лаборатор"
+    xp_reward: 20
+    route: /game/138
+    unlock_after: level-137
+  - id: level-139
+    order: 139
+    title: "Stepik 19: Работа с текстом · 39"
+    topic: files
+    description: "Узел 139: Глитч в узел «агент». мини-проект: распарси лог лаборатории и найди IP"
+    xp_reward: 20
+    route: /game/139
+    unlock_after: level-138
+  - id: level-140
+    order: 140
+    title: "Кризис · уровень 140"
+    topic: checkpoint
+    description: ""
+    xp_reward: 20
+    route: /game/140
+    unlock_after: level-139
+  - id: level-141
+    order: 141
+    title: "Stepik 20: Данные JSON · 41"
+    topic: json
+    description: "Узел 141: Пелагея одна держит фронт — восстанови узел «сервер». мини-проект: рас"
+    xp_reward: 20
+    route: /game/141
+    unlock_after: level-140
+  - id: level-142
+    order: 142
+    title: "Stepik 20: Классы · 42"
+    topic: classes
+    description: "Узел 142: Страж сбоит, почини узел «резерв». мини-проект: распарси лог лаборатор"
+    xp_reward: 20
+    route: /game/142
+    unlock_after: level-141
+  - id: level-143
+    order: 143
+    title: "Stepik 20: Мини-проект Stepik · 43"
+    topic: mini_project
+    description: "Узел 143: Глитч в узел «архив». мини-проект: распарси лог лаборатории и найди IP"
+    xp_reward: 20
+    route: /game/143
+    unlock_after: level-142
+  - id: level-144
+    order: 144
+    title: "Stepik 20: Рекурсия · 44"
+    topic: recursion
+    description: "Узел 144: Финальный рывок: спаси узел «шлюз». мини-проект: распарси лог лаборато"
+    xp_reward: 20
+    route: /game/144
+    unlock_after: level-143
+  - id: level-145
+    order: 145
+    title: "Stepik 20: Lambda · 45"
+    topic: lambda
+    description: "Узел 145: Пелагея одна держит фронт — восстанови узел «мониторинг». мини-проект:"
+    xp_reward: 20
+    route: /game/145
+    unlock_after: level-144
+  - id: level-146
+    order: 146
+    title: "Stepik 20: map и filter · 46"
+    topic: map_filter
+    description: "Узел 146: Страж сбоит, почини узел «периметр». мини-проект: распарси лог лаборат"
+    xp_reward: 20
+    route: /game/146
+    unlock_after: level-145
+  - id: level-147
+    order: 147
+    title: "Stepik 20: Мини-проект Stepik · 47"
+    topic: mini_project
+    description: "Узел 147: Глитч в узел «лог трафика». мини-проект: распарси лог лаборатории и на"
+    xp_reward: 20
+    route: /game/147
+    unlock_after: level-146
+  - id: level-148
+    order: 148
+    title: "Stepik 20: Рекурсия · 48"
+    topic: recursion
+    description: "Узел 148: Финальный рывок: спаси узел «дешифратор». мини-проект: распарси лог ла"
+    xp_reward: 20
+    route: /game/148
+    unlock_after: level-147
+  - id: level-149
+    order: 149
+    title: "Stepik 20: Lambda · 49"
+    topic: lambda
+    description: "Узел 149: Пелагея одна держит фронт — восстанови узел «узел связи». мини-проект:"
+    xp_reward: 20
+    route: /game/149
+    unlock_after: level-148
+  - id: level-150
+    order: 150
+    title: "Финальная битва: IP хакеров"
+    topic: checkpoint
+    description: "IP хакеров — 203.0.113.77, страна — Арстотцка. Выведи сообщение для Интерпола: «"
+    xp_reward: 20
+    route: /game/150
+    unlock_after: level-149

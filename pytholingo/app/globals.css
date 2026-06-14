@@ -1,0 +1,392 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer components {
+  .game-panel {
+    @apply bg-zinc-900/95 backdrop-blur-sm;
+  }
+
+  .room-vignette {
+    background: radial-gradient(
+      ellipse at center,
+      transparent 40%,
+      rgba(0, 0, 0, 0.55) 100%
+    );
+  }
+}
+
+@keyframes screen-shake {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  20% {
+    transform: translate(-6px, 4px);
+  }
+  40% {
+    transform: translate(6px, -4px);
+  }
+  60% {
+    transform: translate(-4px, -6px);
+  }
+  80% {
+    transform: translate(4px, 6px);
+  }
+}
+
+@keyframes flash-red {
+  0%,
+  100% {
+    filter: none;
+  }
+  50% {
+    filter: brightness(1.4) saturate(1.5);
+  }
+}
+
+@keyframes smoke-fade {
+  0% {
+    opacity: 0.8;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@layer utilities {
+  .animate-screen-shake {
+    animation: screen-shake 0.45s ease-in-out;
+  }
+
+  .animate-flash-red {
+    animation: flash-red 0.35s ease-in-out 2;
+  }
+
+  .animate-smoke-fade {
+    animation: smoke-fade 2.5s ease-out forwards;
+  }
+
+  .pixel-avatar {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 240 5.9% 10%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 240 10% 3.9%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+  }
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-geist-sans), system-ui, sans-serif;
+  }
+}
+
+.btn {
+  position: absolute;
+  background-color: transparent;
+  color: white;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Comic cutscene UI */
+.comic-panel {
+  background: radial-gradient(ellipse at center, rgba(15, 23, 42, 0.4), rgba(0, 0, 0, 0.92));
+}
+
+.comic-calm-border {
+  box-shadow: inset 0 0 0 4px rgba(56, 189, 248, 0.5);
+}
+
+.comic-glitch-border {
+  box-shadow:
+    inset 0 0 0 4px rgba(239, 68, 68, 0.7),
+    0 0 24px rgba(239, 68, 68, 0.35);
+  animation: comic-glitch-pulse 1.2s ease-in-out infinite;
+}
+
+.comic-alarm-border {
+  box-shadow:
+    inset 0 0 0 5px rgba(220, 38, 38, 0.85),
+    0 0 32px rgba(220, 38, 38, 0.45);
+}
+
+.comic-shake {
+  animation: comic-shake 0.4s ease-in-out infinite;
+}
+
+.comic-split::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 3px;
+  height: 100%;
+  background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.35), transparent);
+  z-index: 205;
+  pointer-events: none;
+}
+
+.comic-full {
+  background: linear-gradient(135deg, rgba(6, 78, 59, 0.25), rgba(15, 23, 42, 0.9));
+}
+
+.comic-sfx {
+  position: absolute;
+  z-index: 220;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fef08a;
+  text-shadow: 3px 3px 0 #dc2626;
+  font-size: 2.5rem;
+}
+
+.comic-sfx-bang {
+  top: 12%;
+  right: 10%;
+  transform: rotate(-8deg);
+}
+
+.comic-sfx-whoosh {
+  top: 20%;
+  left: 8%;
+  color: #7dd3fc;
+  text-shadow: 2px 2px 0 #1e3a8a;
+}
+
+@keyframes comic-glitch-pulse {
+  0%, 100% { filter: hue-rotate(0deg); }
+  50% { filter: hue-rotate(20deg) brightness(1.1); }
+}
+
+@keyframes comic-shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-3px); }
+  75% { transform: translateX(3px); }
+}
+
+/* Marvel multi-panel comic pages */
+.marvel-page {
+  perspective: 1200px;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(220, 38, 38, 0.12), transparent 45%),
+    radial-gradient(circle at 85% 90%, rgba(56, 189, 248, 0.08), transparent 40%),
+    linear-gradient(160deg, rgba(9, 9, 11, 0.98), rgba(0, 0, 0, 0.95));
+  border: 5px solid #18181b;
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+  box-shadow:
+    0 0 0 2px rgba(250, 204, 21, 0.15),
+    0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+.marvel-page-header {
+  border-bottom: 3px solid rgba(220, 38, 38, 0.45);
+  padding-bottom: 0.5rem;
+}
+
+.marvel-grid {
+  display: grid;
+  gap: 0.65rem;
+  min-height: 12rem;
+}
+
+.marvel-grid-splash {
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+}
+
+.marvel-grid-dual {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: minmax(10rem, 1fr);
+}
+
+.marvel-grid-triple {
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: minmax(8rem, 1fr) minmax(8rem, 1fr);
+}
+
+.marvel-grid-triple .marvel-panel-cell:first-child {
+  grid-column: 1 / -1;
+}
+
+.marvel-grid-wide {
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: minmax(10rem, 1fr);
+}
+
+.marvel-panel-cell {
+  border: 4px solid #fafafa;
+  border-radius: 0.35rem;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.06), transparent 50%),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(255, 255, 255, 0.03) 0,
+      rgba(255, 255, 255, 0.03) 2px,
+      transparent 2px,
+      transparent 6px
+    );
+  box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.45);
+}
+
+.marvel-panel-calm {
+  box-shadow:
+    inset 0 0 0 3px rgba(56, 189, 248, 0.55),
+    inset 0 0 40px rgba(0, 0, 0, 0.45);
+}
+
+.marvel-panel-glitch {
+  box-shadow:
+    inset 0 0 0 3px rgba(239, 68, 68, 0.75),
+    0 0 18px rgba(239, 68, 68, 0.35),
+    inset 0 0 40px rgba(0, 0, 0, 0.45);
+  animation: comic-glitch-pulse 1.4s ease-in-out infinite;
+}
+
+.marvel-panel-alarm {
+  box-shadow:
+    inset 0 0 0 4px rgba(220, 38, 38, 0.9),
+    0 0 24px rgba(220, 38, 38, 0.4),
+    inset 0 0 40px rgba(0, 0, 0, 0.45);
+}
+
+.marvel-caption {
+  letter-spacing: 0.12em;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.marvel-panel-sfx {
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.5rem;
+  z-index: 15;
+  font-weight: 900;
+  font-size: 1.75rem;
+  letter-spacing: 0.06em;
+  color: #fef08a;
+  text-shadow: 3px 3px 0 #dc2626;
+  transform: rotate(-6deg);
+  pointer-events: none;
+}
+
+.marvel-dialogue {
+  border-width: 4px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.marvel-gutter {
+  background: linear-gradient(to bottom, #fafafa, #d4d4d8);
+  width: 4px;
+}
+
+/* Character select */
+.comic-character-select {
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(34, 211, 238, 0.08), transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(232, 121, 249, 0.08), transparent 40%);
+}
+
+.comic-character-card {
+  backdrop-filter: blur(8px);
+}
+
+.comic-portrait-frame {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), transparent);
+}
+
+.comic-portrait-selected {
+  box-shadow: 0 0 20px var(--portrait-accent, rgba(56, 189, 248, 0.5));
+}
+
+.character-portrait-glow::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 1rem;
+  background: radial-gradient(circle, var(--portrait-accent, #22d3ee) 0%, transparent 70%);
+  opacity: 0.35;
+  z-index: -1;
+  filter: blur(8px);
+}
+
+.comic-quote-bubble {
+  position: relative;
+}
+
+.comic-quote-bubble::before {
+  content: "";
+  position: absolute;
+  left: 1.5rem;
+  bottom: -8px;
+  border: 8px solid transparent;
+  border-top-color: rgb(63 63 70);
+  border-bottom: 0;
+}

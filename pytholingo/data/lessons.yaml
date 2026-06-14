@@ -1,0 +1,95 @@
+course:
+  id: python-basics
+  title: Python Basics
+  language: python
+
+lessons:
+  - id: lesson-01
+    order: 1
+    title: "Вторжение"
+    topic: basics
+    description: "Взлом лаборатории — восстановите мониторинг (print, переменные)"
+    xp_reward: 10
+    route: /game/1
+    unlock_after: null
+
+  - id: lesson-02
+    order: 2
+    title: "След хакера"
+    topic: data
+    description: "Отследите пакет данных — списки и индексы"
+    xp_reward: 15
+    route: /game/2
+    unlock_after: lesson-01
+
+  - id: lesson-03
+    order: 3
+    title: "Брешь в периметре"
+    topic: control
+    description: "Закройте уязвимость — if/else"
+    xp_reward: 15
+    route: /game/3
+    unlock_after: lesson-02
+
+  - id: lesson-04
+    order: 4
+    title: "Ложный след"
+    topic: control
+    description: "Расшифруйте ложные данные — цикл while"
+    xp_reward: 18
+    route: /game/4
+    unlock_after: lesson-03
+
+  - id: lesson-05
+    order: 5
+    title: "Тишина в эфире"
+    topic: control
+    description: "Восстановите узел связи — функции def"
+    xp_reward: 18
+    route: /game/5
+    unlock_after: lesson-04
+
+  - id: lesson-06
+    order: 6
+    title: "Пелагея берёт управление"
+    topic: basics
+    description: "Обойдите барьер хакеров — строки"
+    xp_reward: 20
+    route: /game/6
+    unlock_after: lesson-05
+
+  - id: lesson-07
+    order: 7
+    title: "Взлом ответный"
+    topic: data
+    description: "Внедрите агента — словари dict (таймер 3 мин)"
+    xp_reward: 20
+    route: /game/7
+    unlock_after: lesson-06
+
+  - id: lesson-08
+    order: 8
+    title: "Туннель"
+    topic: control
+    description: "Защищённый канал — вложенные циклы"
+    xp_reward: 22
+    route: /game/8
+    unlock_after: lesson-07
+
+  - id: lesson-09
+    order: 9
+    title: "Точка входа"
+    topic: data
+    description: "Сервер с данными — структуры и записи"
+    xp_reward: 22
+    route: /game/9
+    unlock_after: lesson-08
+
+  - id: lesson-10
+    order: 10
+    title: "IP-адрес"
+    topic: basics
+    description: "Вычислите IP хакеров — финал миссии"
+    xp_reward: 30
+    route: /game/10
+    unlock_after: lesson-09

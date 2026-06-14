@@ -1,0 +1,10 @@
+{
+  "name": "velikiy-sayt",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix pytholingo",
+    "build": "npm run build --prefix pytholingo",
+    "start": "npm run start --prefix pytholingo",
+    "install-app": "npm install --prefix pytholingo"
+  }
+}
